@@ -79,8 +79,7 @@ Terima kasih telah menggunakan kalkulator sederhana ini! :D
 Semuanya ada di satu file `kalkulator.py`, isinya kurang lebih dibagi jadi 3 bagian:
 1. **Fungsi fungsi operasi**: tiap operasi dibikin fungsi sendiri pake `def` (`tambah`, `kurang`, `kali`, `bagi`, `pangkat`, `sisabagi`, `akar`), plus fungsi `clear` buat bersihin layar.
 2. **Variabel `ans`**: nyimpen hasil operasi terakhir, awalnya 0. Kalau pas input ngetik `ans`, angkanya diganti sama nilai ini.
-3. **Perulangan utama**: pake `while True` biar programnya jalan terus. Di dalemnya ada `if` / `elif` buat milih operasi sesuai menu, `continue` buat balik ke menu kalau ada error, sama `break` buat keluar kalau milih selesai.
+3. **Perulangan utama**: pake `while True` biar programnya jalan terus. Di dalemnya ada `if` / `elif` buat milih operasi sesuai menu, `continue` buat balik ke menu kalau ada error, sama `break` buat keluar dari loop.
 
 ## Pembuat
-Fachrel, mahasiswa PKU IPB angkatan 63.
-Dibuat buat portofolio pendaftaran staff Biro Riset dan Teknologi (Ristek) Ormawa Eksekutif PKU IPB 2026/2027.
+Fachrel Fayaaz Hibatullah, SB IPB 63.
