@@ -1,7 +1,11 @@
-# Kalkulator simpel
-Simpelnya ini kalkulator sederhana, dibuat pake python dengan tingkat kesulitan rendah (maaf pemula) dan menggunakan kode kode basic aja tanpa gunakan library tambahan. dibuat manual gak pake AI
+# Penugasan Portofolio Ristek
+repo ini berisi penugasan portofolio saya untuk ormawaeksekutifpku bidang riset dan teknologi. saya memilih pilihan coding, yaitu membuat kalkulator sederhana. untuk penjelasannya bisa di cek dibawah ini. kalau mau lebih enak bisa cek langsung web yang saya buat aja untuk tambahan portofolio chapler.my.id
 
-## Fitur
+tambahan untuk laporan singkat dalam berbentuk pdf bisa dicek disini: 
+## Kalkulator simpel
+Simpelnya ini kalkulator sederhana, dibuat pake python dengan tingkat kesulitan rendah dan menggunakan kode kode basic aja tanpa gunakan library tambahan. dibuat manual gak pake AI
+
+### Fitur
 Fitur-fitur yang dipakai disini kurang lebih seperti ini:
 - penjumlahan
 - pengurangan
@@ -12,12 +16,12 @@ Fitur-fitur yang dipakai disini kurang lebih seperti ini:
 - akar kuadrat
 - fitur ANS sebagai hasil dari operasi sebelumnya
 
-## Teknologi
+### Teknologi
 - Bahasa: Python 3.14 (versi lain yang masih python 3 harusnya aman aja)
 - Gak pake library tambahan sama sekali, jadi gak perlu install apa apa lewat `pip`
 - Jalannya di terminal (CLI)
 
-## Cara Menjalankan
+### Cara Menjalankan
 Cara menjalankannya
 1. download python dengan versi terbaru dan VSCODE(opsional)
 2. clone repo ini atau download aja (pencet tombol ijo "code" dan download zip )
@@ -28,7 +32,7 @@ Kalau lewat terminal, masuk dulu ke folder repo nya terus ketik:
 python kalkulator.py
 ```
 
-## Cara Penggunaan
+### Cara Penggunaan
 Diawal akan ada judul dan menu operasi, nilai ans, dan input pilihan menu. (nilai ans di awal = 0)
 masukkan angkanya saja dari nomor nomor menu tersebut. selanjutnya akan ada input angka, bisa di isi menggunakan angka atau ans.
 kemudian hasil akan keluar dan akan muncul pilihan untuk melanjutkan operasi atau selesai.
@@ -75,7 +79,7 @@ Terima kasih telah menggunakan kalkulator sederhana ini! :D
 --------------------------------------------------------------------------
 ```
 
-## Struktur Kode
+### Struktur Kode
 Semuanya ada di satu file `kalkulator.py`, isinya kurang lebih dibagi jadi 3 bagian:
 1. **Fungsi fungsi operasi**: tiap operasi dibikin fungsi sendiri pake `def` (`tambah`, `kurang`, `kali`, `bagi`, `pangkat`, `sisabagi`, `akar`), plus fungsi `clear` buat bersihin layar.
 2. **Variabel `ans`**: nyimpen hasil operasi terakhir, awalnya 0. Kalau pas input ngetik `ans`, angkanya diganti sama nilai ini.
