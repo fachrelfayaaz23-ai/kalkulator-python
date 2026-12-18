@@ -1,5 +1,5 @@
 # Penugasan Portofolio Ristek
-repo ini berisi penugasan portofolio saya untuk ormawaeksekutifpku bidang riset dan teknologi. saya memilih pilihan coding, yaitu membuat kalkulator sederhana. untuk penjelasannya bisa di cek dibawah ini. kalau mau lebih enak bisa cek langsung web yang saya buat aja untuk tambahan portofolio [chapler.my.id](https://chapler.my.id/)
+repo ini berisi penugasan portofolio saya untuk ormawaeksekutifpku bidang riset dan teknologi. saya memilih pilihan coding, yaitu membuat kalkulator sederhana. untuk penjelasannya bisa di cek dibawah ini. kalau mau lebih enak bisa cek langsung web yang saya buat aja untuk tambahan portofolio [chapler.my.id](https://chapler.my.id/) (disarankan buka lewat laptop)
 
 tambahan untuk laporan singkat dalam berbentuk pdf bisa dicek disini: https://drive.google.com/drive/folders/1ksZ6qyxc8-_2Kr53iBswAOLRBUVor0at?usp=sharing
 ## Kalkulator simpel
